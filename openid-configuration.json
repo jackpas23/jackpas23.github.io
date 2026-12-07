@@ -1,0 +1,17 @@
+{
+  "issuer": "https://jackpas23.github.io",
+  "authorization_endpoint": "https://jackpas23.github.io/auth.html",
+  "token_endpoint": "https://jackpas23.github.io/token.json",
+  "userinfo_endpoint": "https://jackpas23.github.io/userinfo.json",
+  "jwks_uri": "https://jackpas23.github.io/jwks.json",
+  "end_session_endpoint": "https://jackpas23.github.io/logout.html",
+  "response_types_supported": ["id_token","id_token token","code","code id_token"],
+  "response_modes_supported": ["form_post","fragment","query"],
+  "grant_types_supported": ["implicit","authorization_code"],
+  "subject_types_supported": ["public"],
+  "id_token_signing_alg_values_supported": ["RS256"],
+  "scopes_supported": ["openid","profile","email"],
+  "claims_supported": ["iss","sub","aud","exp","iat","nonce","email","email_verified","name","given_name","family_name","picture","nickname"],
+  "token_endpoint_auth_methods_supported": ["client_secret_post","client_secret_basic"],
+  "request_uri_parameter_supported": false
+}

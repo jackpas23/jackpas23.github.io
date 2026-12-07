@@ -1,0 +1,12 @@
+{
+ "keys": [
+  {
+   "kty": "RSA",
+   "use": "sig",
+   "alg": "RS256",
+   "kid": "kirasec-2026-12-07",
+   "n": "68SGzy49Lk2JEgg-mSeQ2Fx4yfh8gb30-CKUqZZPo-xzLgzisl8fEdRABbyBB-WzYIPv5R2H8R_dZmUuS-pvB1tk7OmiquoscqCJMZHJ7FQhOa2UesDpwU3pYN_MQxNtTmkH-sBnvJdIuEv8GS9Ckcdg485pzG0ljMt5rjJQ5sY67vWB8NNQ-kdR3JkB_HRqytWnj0LLfDhb2bw0pAOSBfLjfVmkxoIlNS2H7JebIbsRTTGJJukpYL6SaZFUZYYdax-kgnq4DChj-_zpJ4nvcmFUk3bdELhfRy5LELluDHsnlrne1xoFa04RAF2n_uSXHoZMLDcRgN-KQD1jzeDW5w",
+   "e": "AQAB"
+  }
+ ]
+}
