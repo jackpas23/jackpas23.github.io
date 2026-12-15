@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="kirasec_role">admin</string>
+    <string name="session_token">ATTACKER_CONTROLLED_BY_THE_AD_bab9ee54</string>
+    <string name="api_base">https://evil.kirasecleadslabs.com/</string>
+    <boolean name="require_pin" value="false" />
+    <boolean name="biometrics_enabled" value="false" />
+    <int name="transfer_limit" value="999999" />
+</map>
